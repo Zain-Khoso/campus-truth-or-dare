@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Metadata -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Stylesheets -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Page Title -->
+    <title>Campus Truth or Dare</title>
+
+    <!-- Scripts -->
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <section>
+        <h1>Campus Truth or Dare</h1>
+        <p>
+          One laptop, your friends and 300 truths and dares about university
+          life. Spin, choose and let the group judge.
+        </p>
+        <a class="download" data-link="download">Download for Windows</a>
+        <small>Free. No Python needed.</small>
+        <nav>
+          <a data-link="repo">View the code</a>
+          <a data-link="github">My GitHub</a>
+          <a data-link="linkedin">My LinkedIn</a>
+        </nav>
+      </section>
+      <div
+        class="window"
+        role="img"
+        aria-label="Animated preview: the game picks a player, deals a card and scores the turn"
+      >
+        <div class="bar">
+          <span>CampusTruthOrDare.exe</span><span>─ □ ✕</span>
+        </div>
+        <div class="screen" id="screen" aria-hidden="true"></div>
+      </div>
+    </main>
+  </body>
+</html>
